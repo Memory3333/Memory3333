@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Memory Chibwe: Data Science and Digital Technology">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a120f"/><stop offset=".55" stop-color="#0b1f1c"/><stop offset="1" stop-color="#0a1830"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#52f2b0"/><stop offset=".55" stop-color="#3ab8ff"/><stop offset="1" stop-color="#b48cff"/>
+      <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#52f2b0"/><stop offset=".5" stop-color="#3ab8ff"/><stop offset="1" stop-color="#b48cff"/>
+    </linearGradient>
+    <radialGradient id="bell" cx="50%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#8dffd0" stop-opacity=".4"/><stop offset="1" stop-color="#3ab8ff" stop-opacity=".05"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="320" rx="22"/></clipPath>
+    <symbol id="jelly" viewBox="0 0 100 150" overflow="visible">
+      <g fill="none" stroke="#3ab8ff" stroke-opacity=".7" stroke-width="1.4" stroke-linecap="round">
+        <path d="M22 52 q-7 16 0 32 q7 16 0 32 q-5 12 0 24"><animateTransform attributeName="transform" type="skewX" values="0;7;-5;0" dur="2.6s" repeatCount="indefinite"/></path>
+        <path d="M36 54 q6 15 0 30 q-6 15 0 30" stroke="#52f2b0"><animateTransform attributeName="transform" type="skewX" values="0;-6;5;0" dur="2.6s" repeatCount="indefinite"/></path>
+        <path d="M50 55 q-6 17 0 34 q6 17 0 34 q-4 9 0 16"><animateTransform attributeName="transform" type="skewX" values="0;6;-6;0" dur="2.6s" begin="-.6s" repeatCount="indefinite"/></path>
+        <path d="M64 54 q-6 15 0 30 q6 15 0 30" stroke="#52f2b0"><animateTransform attributeName="transform" type="skewX" values="0;5;-6;0" dur="2.6s" begin="-1s" repeatCount="indefinite"/></path>
+        <path d="M78 52 q7 16 0 32 q-7 16 0 32 q5 12 0 24"><animateTransform attributeName="transform" type="skewX" values="0;-7;5;0" dur="2.6s" begin="-1.4s" repeatCount="indefinite"/></path>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="matrix" values="1 0 0 1 0 0; 1.08 0 0 .86 -4 7.3; 1 0 0 1 0 0" keyTimes="0;.4;1" dur="2.6s" repeatCount="indefinite"/>
+        <path d="M8 52 Q8 8 50 6 Q92 8 92 52 Q85 47 78 52 Q71 47 64 52 Q57 47 50 52 Q43 47 36 52 Q29 47 22 52 Q15 47 8 52 Z" fill="url(#bell)" stroke="#8dffd0" stroke-opacity=".9" stroke-width="1.3"/>
+        <path d="M28 34 L50 20 L72 34 L62 44 L50 34 L38 44 Z M28 34 L38 44 M72 34 L62 44 M50 20 L50 34 M22 46 L28 34 M78 46 L72 34" fill="none" stroke="#3ab8ff" stroke-opacity=".8"/>
+        <g fill="#52f2b0"><circle cx="50" cy="20" r="2.6"/><circle cx="28" cy="34" r="2.4"/><circle cx="72" cy="34" r="2.4"/><circle cx="38" cy="44" r="2.2"/><circle cx="62" cy="44" r="2.2"/></g>
+        <circle cx="50" cy="34" r="5" fill="#8dffd0"><animate attributeName="r" values="5;6.5;5" dur="2.6s" repeatCount="indefinite"/></circle>
+      </g>
+    </symbol>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- data network -->
+    <g stroke="#2a6f66" stroke-opacity=".55" stroke-width="1" fill="none">
+      <path d="M40 60 L210 28 L330 96 L520 40 L690 110 L880 52 L1060 120 L1160 60"/>
+      <path d="M330 96 L420 250 L640 280 L880 220 L1060 120"/>
+      <path d="M210 28 L120 200 L420 250"/>
+    </g>
+    <g fill="#52f2b0">
+      <circle cx="40" cy="60" r="3"/><circle cx="210" cy="28" r="3"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="330" cy="96" r="3.5"/><circle cx="520" cy="40" r="3"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="690" cy="110" r="3"/><circle cx="880" cy="52" r="3.5"/><circle cx="1060" cy="120" r="3"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="420" cy="250" r="3"/><circle cx="640" cy="280" r="3"/><circle cx="880" cy="220" r="3"/><circle cx="120" cy="200" r="3"/>
+    </g>
+
+    <!-- jellyfish -->
+    <use href="#jelly" x="960" y="34" width="86" height="130" opacity=".9"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -10; 0 0" dur="5s" repeatCount="indefinite"/></use>
+    <use href="#jelly" x="1090" y="150" width="54" height="82" opacity=".55"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="4s" repeatCount="indefinite"/></use>
+    <use href="#jelly" x="820" y="196" width="40" height="60" opacity=".4"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="3.6s" repeatCount="indefinite"/></use>
+
+    <!-- text -->
+    <text x="72" y="96" font-family="'Courier New',monospace" font-size="20" letter-spacing="6" fill="#52f2b0">HELLO, I'M</text>
+    <text x="68" y="172" font-family="'Trebuchet MS','Segoe UI',Arial,sans-serif" font-size="84" font-weight="700" fill="url(#txt)">Memory Chibwe</text>
+    <text x="72" y="218" font-family="'Courier New',monospace" font-size="26" fill="#3ab8ff">&gt; Data Science &amp; Digital Technology<tspan fill="#52f2b0"> _<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+    <text x="72" y="262" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#b7c9c0">Building data and AI tools for farmers and communities in Malawi</text>
+
+    <rect x="0" y="312" width="1200" height="8" fill="url(#bar)"/>
+  </g>
+</svg>
